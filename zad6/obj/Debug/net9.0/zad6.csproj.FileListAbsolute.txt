@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\bin\Debug\net9.0\zad6.exe
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\bin\Debug\net9.0\zad6.deps.json
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\bin\Debug\net9.0\zad6.runtimeconfig.json
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\bin\Debug\net9.0\zad6.dll
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\bin\Debug\net9.0\zad6.pdb
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.AssemblyInfo.cs
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.dll
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\refint\zad6.dll
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.pdb
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\zad6.genruntimeconfig.cache
+C:\Users\Admin\Desktop\progamir\LINQLAMBDADOMASHNA\zad6\obj\Debug\net9.0\ref\zad6.dll
